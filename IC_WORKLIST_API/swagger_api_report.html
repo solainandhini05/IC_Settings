@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UAT API Validation Report</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 32px; background: #f6f8fa; color: #1f2328; }
+    h1 { margin-bottom: 8px; }
+    .card { background: white; border: 1px solid #d0d7de; border-radius: 8px; padding: 18px; margin: 18px 0; }
+    code { background: #eff1f3; padding: 3px 6px; border-radius: 4px; }
+    .method { display: inline-block; min-width: 52px; text-align: center; color: white; background: #0969da; border-radius: 4px; padding: 4px 8px; }
+    a { color: #0969da; }
+  </style>
+</head>
+<body>
+  <h1>UAT API Validation</h1>
+  <p>Combined endpoints and generated test reports.</p>
+
+  <div class="card">
+    <h2>Critical Findings</h2>
+    <p><span class="method">GET</span> <code>https://analytics-uat.docpanel.com/docpanel-platformworkspace-api/api/v2/settings/get_critical_finding_contact/4118</code></p>
+    <p><span class="method">POST</span> <code>https://analytics-uat.docpanel.com/docpanel-platformworkspace-api/api/v2/settings/critical_finding_contact_update</code></p>
+    <p><span class="method">IC GET</span> <code>https://analytics-uat.docpanel.com/docpanel-platformworkspace-api/api/v2/settings/get_critical_finding_contact/4118</code></p>
+    <p><span class="method">ADMIN GET</span> <code>https://uat.docpanel.com/r4r-marketplace-api/public/index.php/api/v1/settings/get_critical_finding_contact/4118</code></p>
+  </div>
+
+  <div class="card">
+    <h2>Sending Preferences</h2>
+    <p><span class="method">GET</span> <code>https://analytics-uat.docpanel.com/roomsexceptionapi/api/radiologypreferences/4118</code></p>
+    <p><span class="method">POST</span> <code>https://analytics-uat.docpanel.com/roomsexceptionapi/api/radiologypreferences/4118</code></p>
+  </div>
+
+  <div class="card">
+    <h2>Reports</h2>
+    <p><a href="critical_finding_validation.xlsx">Critical Findings Excel Report</a></p>
+    <p><a href="sending_preference_validation.xlsx">Sending Preferences Excel Report</a></p>
+    <p><a href="api_test_report.html">Combined Pytest HTML Report</a></p>
+  </div>
+</body>
+</html>
