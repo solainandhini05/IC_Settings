@@ -1,0 +1,2 @@
+# IC_Settings
+IC_setting_critical_finding , IC_setting_sending_preferences
